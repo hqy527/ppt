@@ -1,0 +1,12 @@
+{
+  "name": "ppt-redesign",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Generate the redesigned logic synthesis slide PPTX",
+  "scripts": {
+    "generate": "node generate_pptx.js"
+  },
+  "dependencies": {
+    "pptxgenjs": "^3.12.0"
+  }
+}
